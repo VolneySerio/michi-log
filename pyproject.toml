@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "michi-log"
+version = "0.1.0"
+description = "Lightweight logging and exception handling for Python applications"
+readme = "README.md"
+requires-python = ">=3.10"
+
+authors = [
+    { name = "João Volney" }
+]
+
+dependencies = []
+
+keywords = [
+    "logging",
+    "exceptions",
+    "debugging",
+    "error-handling"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
